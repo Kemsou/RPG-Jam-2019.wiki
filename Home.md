@@ -1,0 +1,1 @@
+Bienvenue sur le Wiki pour notre RPG dans le monde merveilleux de l'entreprise
